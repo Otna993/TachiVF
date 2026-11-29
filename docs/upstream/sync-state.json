@@ -18,7 +18,7 @@
     },
     "CONTRIBUTING.md": {
       "mode": "100644",
-      "sha": "672681d21769afdfa3f67a35f02dbca8bbc30953"
+      "sha": "8857141737291b4f005364c2a2155d694e1ebd39"
     },
     "LICENSE": {
       "mode": "100644",
@@ -182,7 +182,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/WebView.kt": {
       "mode": "100644",
-      "sha": "ee29e1baa3283ec60ba01c6e53fc8f70990d2d4f"
+      "sha": "bc267cb37249b01071a78af68ec0642106da6860"
     },
     "core/src/main/kotlin/keiyoushi/utils/protobuf/ProtobufDecoder.kt": {
       "mode": "100644",
@@ -506,7 +506,7 @@
     },
     "gradle/libs.versions.toml": {
       "mode": "100644",
-      "sha": "c38c4a1587cebd1ee804fdbaa8bd379086a38335"
+      "sha": "f89480161cdee8213645441abffdd0e2777de766"
     },
     "gradle/wrapper/gradle-wrapper.jar": {
       "mode": "100644",
@@ -514,7 +514,7 @@
     },
     "gradle/wrapper/gradle-wrapper.properties": {
       "mode": "100644",
-      "sha": "d0d1a39c1f537238813e3f36df7524a05d7f6765"
+      "sha": "71bf16a99d4fdd4c9885fc2e19e5d6fceab09f15"
     },
     "gradlew": {
       "mode": "100755",
@@ -842,5 +842,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "7a82aaf73ece5c18beb3fb8ced382eb6b87d1637"
+  "revision": "cf65ae947bd92220bc13f11d9aeb68fc5545daed"
 }
