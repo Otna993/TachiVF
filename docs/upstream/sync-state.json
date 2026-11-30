@@ -182,7 +182,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/WebView.kt": {
       "mode": "100644",
-      "sha": "bc267cb37249b01071a78af68ec0642106da6860"
+      "sha": "5ad517c6ef800e42f8c780235dfc4e08d5579593"
     },
     "core/src/main/kotlin/keiyoushi/utils/protobuf/ProtobufDecoder.kt": {
       "mode": "100644",
@@ -554,7 +554,7 @@
     },
     "lib-multisrc/madara/build.gradle.kts": {
       "mode": "100644",
-      "sha": "cfdc86bd648b2667f956dee11f75e28e8c7607cb"
+      "sha": "d385cdab5e379696e3a8b46eec46f7d6a7616e61"
     },
     "lib-multisrc/madara/res/mipmap-hdpi/ic_launcher.png": {
       "mode": "100644",
@@ -586,7 +586,7 @@
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt": {
       "mode": "100644",
-      "sha": "9f17460d66134ef04237decbb07dcb4ebcb08fa1"
+      "sha": "6d2b6edbdb44229c2a30523a3cad2c4e087732cd"
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraNoAjax.kt": {
       "mode": "100644",
@@ -842,5 +842,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "cf65ae947bd92220bc13f11d9aeb68fc5545daed"
+  "revision": "0793b1b5a0c2946436bb65db2dba3b1cc546a85a"
 }
