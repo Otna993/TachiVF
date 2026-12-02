@@ -18,7 +18,7 @@
     },
     "CONTRIBUTING.md": {
       "mode": "100644",
-      "sha": "8857141737291b4f005364c2a2155d694e1ebd39"
+      "sha": "b503e1715ff1b781dc19408285d184d924d8c1fd"
     },
     "LICENSE": {
       "mode": "100644",
@@ -55,6 +55,22 @@
     "core/src/main/kotlin/keiyoushi/annotation/Source.kt": {
       "mode": "100644",
       "sha": "ceca76f8b302c1975ef19184d9c5f164405b3cf1"
+    },
+    "core/src/main/kotlin/keiyoushi/firestore/Firestore.kt": {
+      "mode": "100644",
+      "sha": "0d4994e4e17ab123ebc2ddfa408984e5f8b992b2"
+    },
+    "core/src/main/kotlin/keiyoushi/firestore/FirestoreDocument.kt": {
+      "mode": "100644",
+      "sha": "ef6db2b1f67df488a8e529ecc91db0d8fac260bf"
+    },
+    "core/src/main/kotlin/keiyoushi/firestore/Listen.kt": {
+      "mode": "100644",
+      "sha": "c09b6722ec1ae65e99978aa3e810b4d994830b97"
+    },
+    "core/src/main/kotlin/keiyoushi/firestore/StructuredQuery.kt": {
+      "mode": "100644",
+      "sha": "5d9b2f4795d5ba7fd27924b15f7b15893f7b6fec"
     },
     "core/src/main/kotlin/keiyoushi/network/BaseUrlFetchInterceptor.kt": {
       "mode": "100644",
@@ -276,6 +292,10 @@
       "mode": "100644",
       "sha": "eb807f04e57153d68fb1d9cc24c64d74e5603020"
     },
+    "core/src/test/kotlin/keiyoushi/firestore/FirestoreTest.kt": {
+      "mode": "100644",
+      "sha": "454ad9858a549acadcc1f5757697c40bbbefda68"
+    },
     "core/src/test/kotlin/keiyoushi/network/BrowserHeadersCacheTest.kt": {
       "mode": "100644",
       "sha": "1ea09add21b06e3096dd59ef98f593c3d315b484"
@@ -327,6 +347,14 @@
     "core/src/test/kotlin/keiyoushi/zip/ZipTest.kt": {
       "mode": "100644",
       "sha": "b88f4b85ac567af3bdbfdbd8f345c8c8deff0cfd"
+    },
+    "core/src/test/resources/firestore/document.json": {
+      "mode": "100644",
+      "sha": "dec0631328fb5d1f8ae6f1b3430a7a22e68c2faf"
+    },
+    "core/src/test/resources/firestore/listen_backchannel.txt": {
+      "mode": "100644",
+      "sha": "84c7c3fe5e51463f47be324cd0f88ade40d4c9bb"
     },
     "core/src/test/resources/reactflight/collections.txt": {
       "mode": "100644",
@@ -842,5 +870,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "0793b1b5a0c2946436bb65db2dba3b1cc546a85a"
+  "revision": "c5803ad5f87e7195a50f01a1afa79a57099f4089"
 }
