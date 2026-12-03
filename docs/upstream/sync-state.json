@@ -18,7 +18,7 @@
     },
     "CONTRIBUTING.md": {
       "mode": "100644",
-      "sha": "b503e1715ff1b781dc19408285d184d924d8c1fd"
+      "sha": "f04f223f7527bb95511bcff1ee3f6ba9ba438d98"
     },
     "LICENSE": {
       "mode": "100644",
@@ -870,5 +870,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "c5803ad5f87e7195a50f01a1afa79a57099f4089"
+  "revision": "5582de79d8aefcc287371fe28ab455d0dd93e54c"
 }
