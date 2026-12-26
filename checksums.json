@@ -1,12 +1,12 @@
 {
-  "apk/tachiyomi-fr.animesama-v1.6.3.apk": "543fdee011fae1e26c784a58e332964b958d35ae3fa386cc856f6ff99dd1bc76",
-  "apk/tachiyomi-fr.aniverse-v1.6.4.apk": "4f083b17fd85ea96591d88913f49d009b2c0b2b328c7370573f5c81759ef4a94",
-  "apk/tachiyomi-fr.japscan-v1.6.6.apk": "6dd3ea56174c86425e3d8d8e65a59f52113a5c959a64b13e86f95542f9f4ff7c",
-  "apk/tachiyomi-fr.mangakawaii-v1.6.2.apk": "4b71dfefc5867134033a4d9705179cc8391d3c3983cdc39e03698a4f69a882dd",
-  "apk/tachiyomi-fr.mangascantrad-v1.6.66.apk": "f07da1a925dec9a0b145448cd3b18cbc305cd7c16ce8a08ef2a00e4bab081953",
-  "jar/tachiyomi-fr.animesama-v1.6.3.jar": "bc586898395afc8ce80a4107f2e8c12902634fe420bf897372f123727a959900",
-  "jar/tachiyomi-fr.aniverse-v1.6.4.jar": "3951004a21b6317b829e4c3cc33cfbbdf73ccc494b6ca9fa8a55cdfb02064b82",
-  "jar/tachiyomi-fr.japscan-v1.6.6.jar": "0c4ea4082a107a9b335bd51fc3176b4f141955c77aceddccac015b684f01c968",
-  "jar/tachiyomi-fr.mangakawaii-v1.6.2.jar": "a19f48927ad23540207bea06e2039a34c0879521b0f9181ddaa2452b102fbc71",
-  "jar/tachiyomi-fr.mangascantrad-v1.6.66.jar": "0f3d73ed7239c80b063ae7604f09dd231c631900f75c198ffc3c5a91e1003ffc"
+  "apk/tachiyomi-fr.animesama-v1.6.4.apk": "8cd064a8f8f91cea1485398d6e149e8e5473c2685d80755960c985af927cc0c2",
+  "apk/tachiyomi-fr.aniverse-v1.6.4.apk": "cd33a0337b4f564b9c0dea0b68fa54adc492394192669c8fac874b1c2a37df5c",
+  "apk/tachiyomi-fr.japscan-v1.6.8.apk": "f4eda54d8f8076ecc27681e9a723074131955df2461c8ffa483b62cd2111f117",
+  "apk/tachiyomi-fr.mangakawaii-v1.6.3.apk": "fde1ccd9d8cf7a0360248db6d1b6def16c74d86451013dcdc71a2548c7e42538",
+  "apk/tachiyomi-fr.mangascantrad-v1.6.74.apk": "de127bf853f06ea6d01f183c409419a2f186c59944cc50a95c9f63abf886601e",
+  "jar/tachiyomi-fr.animesama-v1.6.4.jar": "018dda1de2aafdec1beb46c99416a44e0d666c768c3c264d3994e3d0a63b7e4d",
+  "jar/tachiyomi-fr.aniverse-v1.6.4.jar": "a9c6e0cfb453f9c4d596b01cbffce4e117bc59378ad8e76a256de3f6cca5fa7a",
+  "jar/tachiyomi-fr.japscan-v1.6.8.jar": "70efb2528baa95e63ce03072bc61ce4e6b7336fec1d921278fae23a02ec6870c",
+  "jar/tachiyomi-fr.mangakawaii-v1.6.3.jar": "08b4752695f50a410020bc041208aa6b02d8429d402bf7586efb7eeb567f8079",
+  "jar/tachiyomi-fr.mangascantrad-v1.6.74.jar": "aeb688c8a221e5240de8c8c059c9d11f04f0e20dc8896682a13accc13e349873"
 }

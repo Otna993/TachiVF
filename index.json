@@ -11,20 +11,20 @@
         "name": "AnimeSama",
         "packageName": "eu.kanade.tachiyomi.extension.fr.animesama",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.animesama-v1.6.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.animesama-v1.6.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/icon/eu.kanade.tachiyomi.extension.fr.animesama.png",
-          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.animesama-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.animesama-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5104384223103778991",
             "name": "AnimeSama",
             "language": "fr",
-            "homeUrl": "https://anime-sama.to"
+            "homeUrl": "https://anime-sama.tv"
           }
         ]
       },
@@ -53,13 +53,13 @@
         "name": "Japscan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.japscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.japscan-v1.6.6.apk",
+          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.japscan-v1.6.8.apk",
           "iconUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/icon/eu.kanade.tachiyomi.extension.fr.japscan.png",
-          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.japscan-v1.6.6.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.japscan-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -74,13 +74,13 @@
         "name": "Mangakawaii",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangakawaii",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.mangakawaii-v1.6.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.mangakawaii-v1.6.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/icon/eu.kanade.tachiyomi.extension.fr.mangakawaii.png",
-          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.mangakawaii-v1.6.2.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.mangakawaii-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -95,20 +95,20 @@
         "name": "Manga-Scantrad",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangascantrad",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.mangascantrad-v1.6.66.apk",
+          "apkUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/apk/tachiyomi-fr.mangascantrad-v1.6.74.apk",
           "iconUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/icon/eu.kanade.tachiyomi.extension.fr.mangascantrad.png",
-          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.mangascantrad-v1.6.66.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Otna993/TachiVF/repo/jar/tachiyomi-fr.mangascantrad-v1.6.74.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106074",
+        "versionName": "1.6.74",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "540252682818453285",
             "name": "Manga-Scantrad",
             "language": "fr",
-            "homeUrl": "https://manga-scantrad.io"
+            "homeUrl": "https://manga-scantrad.com"
           }
         ]
       }
