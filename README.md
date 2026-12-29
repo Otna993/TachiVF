@@ -17,5 +17,4 @@ Sources : Manga-Scantrad, MangaKawaii, AnimeSama Scan, Aniverse, Japscan.
 
 Basé sur [Keiyoushi](https://github.com/keiyoushi/extensions-source), licence Apache-2.0.
 Synchronisation automatique toutes les six heures, puis compilation et publication si les vérifications passent.
-Patchs locaux : [patches/japscan](patches/japscan), appliqués après synchronisation et avant compilation.
 Tachimanga : les quatre premières sources validées ; Japscan à tester. Mihon : non testé.

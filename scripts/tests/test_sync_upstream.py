@@ -108,12 +108,3 @@ class SyncTests(unittest.TestCase):
         local = base.replace(b'"Keiyoushi"', b'"TachiVF"')
         upstream = b'rootProject.name = "Keiyoushi"\n'
         self.assertEqual(sync.merge_settings(base, local, upstream), b'rootProject.name = "TachiVF"\n')
-
-    def test_japscan_is_synchronized_without_changing_patch_series(self):
-        path = 'src/fr/japscan/src/Source.kt'
-        self.write(self.upstream, path, b'upstream Japscan fix\n')
-        self.write(self.upstream, 'patches/japscan/series', b'foreign.patch\n')
-        self.commit()
-        changes, _ = self.plan()
-        self.assertIn(path, changes)
-        self.assertNotIn('patches/japscan/series', changes)
