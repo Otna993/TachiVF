@@ -51,7 +51,7 @@ jobs:
         env:
           SIGNING_BUNDLE: ${{ secrets.TACHIVF_SIGNING }}
         run: python scripts/signing.py restore
-      - name: Apply local patches, lint and compile extensions
+      - name: Lint and compile extensions
         run: sh scripts/build.sh
       - name: Save APKs and JARs
         uses: actions/upload-artifact@v7.0.2

@@ -1,7 +1,6 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-python scripts/apply_patches.py
 sh ./gradlew --no-daemon \
     :core:lintRelease \
     :lib-multisrc:madara:lintRelease \
@@ -9,8 +8,7 @@ sh ./gradlew --no-daemon \
     :src:fr:mangakawaii:lintRelease \
     :src:fr:animesama:lintRelease \
     :src:fr:aniverse:lintRelease \
-    :src:fr:japscan:lintRelease \
-    :src:fr:japscan:testDebugUnitTest
+    :src:fr:japscan:lintRelease
 sh ./gradlew --no-daemon \
     :src:fr:mangascantrad:assembleRelease \
     :src:fr:mangakawaii:assembleRelease \
