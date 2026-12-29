@@ -18,7 +18,7 @@
     },
     "CONTRIBUTING.md": {
       "mode": "100644",
-      "sha": "ef0de970442faa4bbe853ffc686bffffc416f8b7"
+      "sha": "733b379fc5c20f2adaf28a6bcc0873a4d036a8b6"
     },
     "LICENSE": {
       "mode": "100644",
@@ -58,7 +58,7 @@
     },
     "core/src/main/kotlin/keiyoushi/firestore/Firestore.kt": {
       "mode": "100644",
-      "sha": "3eebc4bd842a159673aa59f5c736ec4d3e5cfb39"
+      "sha": "218e374dc8127f4f05e2e0ceba564a106cdca054"
     },
     "core/src/main/kotlin/keiyoushi/firestore/FirestoreDocument.kt": {
       "mode": "100644",
@@ -66,7 +66,7 @@
     },
     "core/src/main/kotlin/keiyoushi/firestore/Listen.kt": {
       "mode": "100644",
-      "sha": "c09b6722ec1ae65e99978aa3e810b4d994830b97"
+      "sha": "9d70b2c2d475910cab38be692a1b286935195b5d"
     },
     "core/src/main/kotlin/keiyoushi/firestore/StructuredQuery.kt": {
       "mode": "100644",
@@ -102,15 +102,23 @@
     },
     "core/src/main/kotlin/keiyoushi/network/RateLimit.kt": {
       "mode": "100644",
-      "sha": "8c811e08bf5e5ef06b12559a51a99c85771ad1ae"
+      "sha": "04edac229644ada4cfb413d49e5e7841c7b489b0"
     },
     "core/src/main/kotlin/keiyoushi/network/UserAgent.kt": {
       "mode": "100644",
       "sha": "520ae9dbb0751b672c10c087a65189c36e63e517"
     },
+    "core/src/main/kotlin/keiyoushi/network/WebShieldInterceptor.kt": {
+      "mode": "100644",
+      "sha": "59790e68542c21c9ba8bed1ee76f3ae2dc35b554"
+    },
     "core/src/main/kotlin/keiyoushi/network/XorInterceptor.kt": {
       "mode": "100644",
       "sha": "df0a6960c973f8d79f3237bd27f01419ca20f011"
+    },
+    "core/src/main/kotlin/keiyoushi/pdf/PdfReader.kt": {
+      "mode": "100644",
+      "sha": "598150481d45ba585f3b70bc5d0c23c9545cb77b"
     },
     "core/src/main/kotlin/keiyoushi/source/CustomUrlPreferences.kt": {
       "mode": "100644",
@@ -122,7 +130,7 @@
     },
     "core/src/main/kotlin/keiyoushi/source/KeiSource.kt": {
       "mode": "100644",
-      "sha": "99f8df875ece8ff2f8c1abf43a88ba2f0c013157"
+      "sha": "53a4dafc4e14c8b84dfc51fceda202669676f6a5"
     },
     "core/src/main/kotlin/keiyoushi/source/MirrorPreferences.kt": {
       "mode": "100644",
@@ -174,7 +182,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/Binary.kt": {
       "mode": "100644",
-      "sha": "456b14a28c4abca6f2718de5914708b444995692"
+      "sha": "9889277e7c194711103e71d12e62b40eb115e44b"
     },
     "core/src/main/kotlin/keiyoushi/utils/Collections.kt": {
       "mode": "100644",
@@ -190,7 +198,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/Crypto.kt": {
       "mode": "100644",
-      "sha": "e5eae4ba883952bfea31204ef960db3190c2f043"
+      "sha": "74e2cf5a393b5d9ccbc68589634db4aa7e585aba"
     },
     "core/src/main/kotlin/keiyoushi/utils/Date.kt": {
       "mode": "100644",
@@ -222,11 +230,11 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/Markdown.kt": {
       "mode": "100644",
-      "sha": "93809aed8db62020bd8f0dd02b125eecff7db6b3"
+      "sha": "c48a1c446aeb3a5fd647d76cfea2603933c0d4e9"
     },
     "core/src/main/kotlin/keiyoushi/utils/NextJs.kt": {
       "mode": "100644",
-      "sha": "d49f6cd48cb50aa8579f8a71749ed218c4b64da5"
+      "sha": "6725b143ab0e73242ca75541d6bc0e6e063eb21d"
     },
     "core/src/main/kotlin/keiyoushi/utils/Preferences.kt": {
       "mode": "100644",
@@ -234,7 +242,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/Protobuf.kt": {
       "mode": "100644",
-      "sha": "5fa68ede216d41cd093a8646be39dfe7acc57e39"
+      "sha": "46400f123dfb61bd0113ccf543c70379c67d01a9"
     },
     "core/src/main/kotlin/keiyoushi/utils/SeedRandom.kt": {
       "mode": "100644",
@@ -250,7 +258,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/WebView.kt": {
       "mode": "100644",
-      "sha": "27924d270fb6edb452b0ae16a1fae00189e44350"
+      "sha": "fff627279d3f74e6baf2229013add3dacc77f4a9"
     },
     "core/src/main/kotlin/keiyoushi/utils/protobuf/ProtobufDecoder.kt": {
       "mode": "100644",
@@ -270,7 +278,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/ui/ActivityTracker.kt": {
       "mode": "100644",
-      "sha": "e938e0e1cf3e48119c9dbe14bad510439efc008e"
+      "sha": "f957d726ea5a478730ac7db76bc316f2239c37c2"
     },
     "core/src/main/kotlin/keiyoushi/utils/ui/DialogHelper.kt": {
       "mode": "100644",
@@ -278,15 +286,15 @@
     },
     "core/src/main/kotlin/keiyoushi/webview/internal/WebViewGlueBridge.kt": {
       "mode": "100644",
-      "sha": "3c63935eab5cf88a950ddfac9875a2769f508e0d"
+      "sha": "c7b37df8e93ca7d317265ef9593c4440c434a0b1"
     },
     "core/src/main/kotlin/keiyoushi/zip/RemoteZip.kt": {
       "mode": "100644",
-      "sha": "e48c602612a159d961820f25bd1e3ac8290e8c87"
+      "sha": "a6c078c69755829df3da16ccea963f35286cdb66"
     },
     "core/src/main/kotlin/keiyoushi/zip/Zip.kt": {
       "mode": "100644",
-      "sha": "88179d14c39b06d05e3dc9a64d9a0df20ba2a2aa"
+      "sha": "0847c6b54bdb89a762d86fd53b540e1ea0279f7a"
     },
     "core/src/main/kotlin/org/chromium/support_lib_boundary/JsReplyProxyBoundaryInterface.kt": {
       "mode": "100644",
@@ -379,6 +387,10 @@
     "core/src/test/kotlin/keiyoushi/source/model/SMangaUpdateTest.kt": {
       "mode": "100644",
       "sha": "5302bc2500e90245e2887ceb97d59708cbda227d"
+    },
+    "core/src/test/kotlin/keiyoushi/utils/BinaryTest.kt": {
+      "mode": "100644",
+      "sha": "c2b62cad7f9f0e8f93214d12550e9949abd44c7d"
     },
     "core/src/test/kotlin/keiyoushi/utils/CountTest.kt": {
       "mode": "100644",
@@ -570,7 +582,7 @@
     },
     "gradle/build-logic/src/main/kotlin/io/github/keiyoushi/gradle/internal/configurations/Kotlin.kt": {
       "mode": "100644",
-      "sha": "6c9f4e20d56d000d3dc8f41384aafb0da49fcc7d"
+      "sha": "12ce91522e73493dfd50e7b2a9684aa8ad78a14c"
     },
     "gradle/build-logic/src/main/kotlin/io/github/keiyoushi/gradle/internal/extensions/DependencyHandlerScope.kt": {
       "mode": "100644",
@@ -694,7 +706,7 @@
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt": {
       "mode": "100644",
-      "sha": "5b415916bab65dfe1d015f2c02aa0d01a0657fba"
+      "sha": "bd8e40b470db1b82a1115f6a99c3c5a3d7654b32"
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraNoAjax.kt": {
       "mode": "100644",
@@ -706,11 +718,7 @@
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/ReaderCheckInterceptor.kt": {
       "mode": "100644",
-      "sha": "9fbb8e3f24874f4fe89f7bba2507cd7f79602181"
-    },
-    "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/WebShieldInterceptor.kt": {
-      "mode": "100644",
-      "sha": "0e9f7eb457aaac4b5f9414f5aad2e115e30bf2dc"
+      "sha": "851da56f63761517d3ef0783b737188ec9e9fb26"
     },
     "lib/i18n/build.gradle.kts": {
       "mode": "100644",
@@ -718,7 +726,7 @@
     },
     "lib/i18n/src/keiyoushi/lib/i18n/Intl.kt": {
       "mode": "100644",
-      "sha": "0f3c89a4e1ff285ecf354e8b69468ae303aa056c"
+      "sha": "e35d5bcc24bae0a8b56db30dc46c00e2e7e1dca0"
     },
     "lint-rules/build.gradle.kts": {
       "mode": "100644",
@@ -726,7 +734,7 @@
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/KeiIssueRegistry.kt": {
       "mode": "100644",
-      "sha": "b84d840c3a24dec637d87cd937fabacff6f1fcd7"
+      "sha": "3941d05aa1cd043be760a8d0bec5a15125aed8e7"
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/Util.kt": {
       "mode": "100644",
@@ -742,7 +750,7 @@
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/DateTimeDetector.kt": {
       "mode": "100644",
-      "sha": "8a67e9c30a95372f9156021cb5d107d4a18e35ce"
+      "sha": "1c6822bf54abd141533c13336dbc2a7558fe88ac"
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/FlowDetector.kt": {
       "mode": "100644",
@@ -751,6 +759,10 @@
     "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/IconDetector.kt": {
       "mode": "100644",
       "sha": "9b8d5af78baa3c921781d7eff66e672dd19dc0af"
+    },
+    "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/JavaApiDetector.kt": {
+      "mode": "100644",
+      "sha": "6e22617a107eaace94c9c6216afcd9373e695575"
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/JsonDetector.kt": {
       "mode": "100644",
@@ -762,7 +774,7 @@
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/KotlinIdiomDetector.kt": {
       "mode": "100644",
-      "sha": "0d2954e6308fe00a901001ec99113a11f2823900"
+      "sha": "f4ab40e2aa871c7ac35cfc41495ed9c8f89c0c87"
     },
     "lint-rules/src/main/kotlin/keiyoushi/lint/detectors/NetworkDetector.kt": {
       "mode": "100644",
@@ -778,7 +790,7 @@
     },
     "lint-rules/src/test/kotlin/keiyoushi/lint/DetectorsTest.kt": {
       "mode": "100644",
-      "sha": "cf23323dd63c79329109eabe8e05dad933620665"
+      "sha": "9547de151beb91fd85a94a8395fd920f888ea93c"
     },
     "lint-rules/src/test/kotlin/keiyoushi/lint/ResourcesTest.kt": {
       "mode": "100644",
@@ -886,7 +898,7 @@
     },
     "src/fr/japscan/src/eu/kanade/tachiyomi/extension/fr/japscan/Japscan.kt": {
       "mode": "100644",
-      "sha": "0b829d5c73a1053ebd166a69b2c617ac321202bb"
+      "sha": "40525ecb68756fd7c275d088ee504edddee6a8bc"
     },
     "src/fr/japscan/src/eu/kanade/tachiyomi/extension/fr/japscan/ReaderScripts.kt": {
       "mode": "100644",
@@ -922,7 +934,7 @@
     },
     "src/fr/mangakawaii/src/eu/kanade/tachiyomi/extension/fr/mangakawaii/MangaKawaii.kt": {
       "mode": "100644",
-      "sha": "4265f5afd7138ed37b4c1d926e1eeafbf7c073cf"
+      "sha": "e9a473dcbfbeb6c225147411dd38a511b0d08749"
     },
     "src/fr/mangascantrad/build.gradle.kts": {
       "mode": "100644",
@@ -1066,5 +1078,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "1284757b37c4acacd448faddceb532742bc5dcb9"
+  "revision": "8ca05b73ada878e8619bd9ed342171bffda107f4"
 }
