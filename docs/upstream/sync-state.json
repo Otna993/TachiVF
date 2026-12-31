@@ -250,7 +250,7 @@
     },
     "core/src/main/kotlin/keiyoushi/utils/Trackers.kt": {
       "mode": "100644",
-      "sha": "00435cdeae35c674b9a4680295c8365534e37d43"
+      "sha": "ef64750483c47da3de46dc22b64798af70af593c"
     },
     "core/src/main/kotlin/keiyoushi/utils/TurnstileHelper.kt": {
       "mode": "100644",
@@ -418,7 +418,7 @@
     },
     "core/src/test/kotlin/keiyoushi/utils/TrackersTest.kt": {
       "mode": "100644",
-      "sha": "3a410d5a38eb39e7555c995351ada9ecca0b4e28"
+      "sha": "6e86b6726d68300b7256a851da4dfc5e9e875a2a"
     },
     "core/src/test/kotlin/keiyoushi/utils/XorTest.kt": {
       "mode": "100644",
@@ -1078,5 +1078,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "8ca05b73ada878e8619bd9ed342171bffda107f4"
+  "revision": "de7742e161c23445efffa8891caeefe93f9a9784"
 }
