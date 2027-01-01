@@ -14,11 +14,11 @@
     },
     "AGENTS.md": {
       "mode": "100644",
-      "sha": "f09c9e2c47a472b3870dd38b0f2b1714645d46e3"
+      "sha": "c098f657088d40e39725fc604818ba124d2e811d"
     },
     "CONTRIBUTING.md": {
       "mode": "100644",
-      "sha": "733b379fc5c20f2adaf28a6bcc0873a4d036a8b6"
+      "sha": "716bdcc6bf836d7941f4e6fe5a678f28d1a3ff6a"
     },
     "LICENSE": {
       "mode": "100644",
@@ -71,6 +71,10 @@
     "core/src/main/kotlin/keiyoushi/firestore/StructuredQuery.kt": {
       "mode": "100644",
       "sha": "8812f8d9c305022894b568cfcf2b463fa4d1acd3"
+    },
+    "core/src/main/kotlin/keiyoushi/network/AppUserAgent.kt": {
+      "mode": "100644",
+      "sha": "0c3d0e6db581d4d7c12fb59c55f846cfc1d03f1b"
     },
     "core/src/main/kotlin/keiyoushi/network/BaseUrlFetchInterceptor.kt": {
       "mode": "100644",
@@ -370,7 +374,7 @@
     },
     "core/src/test/kotlin/keiyoushi/network/UserAgentTest.kt": {
       "mode": "100644",
-      "sha": "ee3acc9b43b615d4248132bd6195893e4e766ba2"
+      "sha": "77023db086640af4bbfd583b1cb9313df3984d92"
     },
     "core/src/test/kotlin/keiyoushi/network/WebKitBrowserHeadersTest.kt": {
       "mode": "100644",
@@ -514,7 +518,7 @@
     },
     "gradle/build-logic/src/main/kotlin/ExtensionPlugin.kt": {
       "mode": "100644",
-      "sha": "b761fe8fe899a7d533b066e4e7b5229bed847b77"
+      "sha": "799535526bbdd707cce1c0b99c532684bb6cf092"
     },
     "gradle/build-logic/src/main/kotlin/LibraryPlugin.kt": {
       "mode": "100644",
@@ -602,7 +606,7 @@
     },
     "gradle/build-logic/src/main/kotlin/io/github/keiyoushi/gradle/tasks/CreateExtensionJarTask.kt": {
       "mode": "100644",
-      "sha": "44fee780cba8cf1ede7f8784ca51a98c1bce9e96"
+      "sha": "be57010d43c7a3be2ba2deef83c77bffd6a118d1"
     },
     "gradle/build-logic/src/main/kotlin/io/github/keiyoushi/gradle/tasks/GenerateManifestTask.kt": {
       "mode": "100644",
@@ -1012,6 +1016,10 @@
       "mode": "100644",
       "sha": "33557f64e98fa45c85bebae47a44d18e9e365242"
     },
+    "stub/src/main/java/eu/kanade/tachiyomi/extension/BuildConfig.java": {
+      "mode": "100644",
+      "sha": "df5d8bcd2d2855d1bcf69e5448046c1b496f1d19"
+    },
     "stub/src/main/java/eu/kanade/tachiyomi/network/HttpException.kt": {
       "mode": "100644",
       "sha": "55f4b00d6b18da952809c0796683eddfc2e3df04"
@@ -1078,5 +1086,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "de7742e161c23445efffa8891caeefe93f9a9784"
+  "revision": "a7ee4751fbbe14a08f949aa8a351ccde4eba3e7d"
 }
