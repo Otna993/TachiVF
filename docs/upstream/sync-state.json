@@ -18,7 +18,7 @@
     },
     "CONTRIBUTING.md": {
       "mode": "100644",
-      "sha": "716bdcc6bf836d7941f4e6fe5a678f28d1a3ff6a"
+      "sha": "8b1ba747375df4eaa0fef5e7649cdaac48546283"
     },
     "LICENSE": {
       "mode": "100644",
@@ -678,7 +678,7 @@
     },
     "lib-multisrc/madara/build.gradle.kts": {
       "mode": "100644",
-      "sha": "1c49183f33d4a8d8bdfc37ad57818638a6461a6e"
+      "sha": "9f2de626483b77a0be7b9d6dd5da55f09cd0001c"
     },
     "lib-multisrc/madara/res/mipmap-hdpi/ic_launcher.png": {
       "mode": "100644",
@@ -706,7 +706,7 @@
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/Madara.kt": {
       "mode": "100644",
-      "sha": "0a7e67cabc03c431fc2eee1c4a2059b9032a3a18"
+      "sha": "db939be261c4cee22d614fafff62626ee35a6fa1"
     },
     "lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt": {
       "mode": "100644",
@@ -1086,5 +1086,5 @@
     }
   },
   "repository": "keiyoushi/extensions-source",
-  "revision": "a7ee4751fbbe14a08f949aa8a351ccde4eba3e7d"
+  "revision": "a7c04fc1c551b50f05e8151354ba3cbc7b8e3a0d"
 }
